@@ -2,7 +2,7 @@
 using namespace std;
 
 int main(){
-    int x[3][3],y[3][3],c[0][0];
+    int x[3][3],y[3][3],c[3][3];
     cout << "Matrix 1" << endl;
     for(int i=0;i<3;i++){
         for(int j=0;j<3;j++){
